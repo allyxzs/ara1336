@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1336 logo">
+<rect width="240" height="240" rx="52" fill="#060d24"/>
+<polygon points="120,18 52,196 188,196" fill="#facc15" opacity="0.22"/>
+<ellipse cx="120" cy="198" rx="72" ry="16" fill="#facc15" opacity="0.45"/>
+<circle cx="120" cy="42" r="13" fill="#facc15"/>
+<path d="M70 196 q14-58 50-58 q36 0 50 58" fill="none" stroke="#a5b4fc" stroke-width="7" stroke-linecap="round"/>
+<path d="M120 138 v58 M96 162 q24-12 48 0" fill="none" stroke="#e9edff" stroke-width="6" stroke-linecap="round"/>
+<circle cx="70" cy="196" r="7" fill="#38bdf8"/><circle cx="170" cy="196" r="7" fill="#38bdf8"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" role="img" aria-label="Poetry route map, Lisbon night theme">
+<rect width="880" height="520" fill="#060d24"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#e6ecff">ARA 1336 — Poetry route · Lisbon · night</text>
+<polygon points="440,60 180,470 700,470" fill="#facc15" opacity="0.07"/>
+<line x1="284.4" y1="286.0" x2="148.3" y2="198.0" stroke="#818cf8" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="224.4" y="234.0" font-family="monospace" font-size="14" fill="#a5b4fc">1.06 km</text>
+<line x1="148.3" y1="198.0" x2="498.3" y2="231.0" stroke="#818cf8" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="331.3" y="206.5" font-family="monospace" font-size="14" fill="#a5b4fc">1.82 km</text>
+<line x1="498.3" y1="231.0" x2="595.6" y2="187.0" stroke="#818cf8" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="554.9" y="201.0" font-family="monospace" font-size="14" fill="#a5b4fc">0.64 km</text>
+<line x1="595.6" y1="187.0" x2="712.2" y2="176.0" stroke="#818cf8" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="661.9" y="173.5" font-family="monospace" font-size="14" fill="#a5b4fc">0.61 km</text>
+<circle cx="284.4" cy="286.0" r="17" fill="#facc15" stroke="#e6ecff" stroke-width="2"/><text x="284.4" y="291.0" font-family="monospace" font-size="16" font-weight="700" fill="#0a1230" text-anchor="middle">1</text><text x="308.4" y="291.0" font-family="monospace" font-size="15" fill="#dbe4ff">Alfama viewpoint — Fernando Pessoa</text>
+<circle cx="148.3" cy="198.0" r="17" fill="#38bdf8" stroke="#e6ecff" stroke-width="2"/><text x="148.3" y="203.0" font-family="monospace" font-size="16" font-weight="700" fill="#0a1230" text-anchor="middle">2</text><text x="172.3" y="203.0" font-family="monospace" font-size="15" fill="#dbe4ff">Graça square at dusk — Eugénio de Andrade</text>
+<circle cx="498.3" cy="231.0" r="17" fill="#facc15" stroke="#e6ecff" stroke-width="2"/><text x="498.3" y="236.0" font-family="monospace" font-size="16" font-weight="700" fill="#0a1230" text-anchor="middle">3</text><text x="522.3" y="236.0" font-family="monospace" font-size="15" fill="#dbe4ff">Chiado café table — Mário de Sá-Carneiro</text>
+<circle cx="595.6" cy="187.0" r="17" fill="#facc15" stroke="#e6ecff" stroke-width="2"/><text x="595.6" y="192.0" font-family="monospace" font-size="16" font-weight="700" fill="#0a1230" text-anchor="middle">4</text><text x="619.6" y="192.0" font-family="monospace" font-size="15" fill="#dbe4ff">Bairro Alto window — Florbela Espanca</text>
+<circle cx="712.2" cy="176.0" r="17" fill="#38bdf8" stroke="#e6ecff" stroke-width="2"/><text x="712.2" y="181.0" font-family="monospace" font-size="16" font-weight="700" fill="#0a1230" text-anchor="middle">5</text><text x="736.2" y="181.0" font-family="monospace" font-size="15" fill="#dbe4ff">Estrela garden bench — Cesário Verde</text>
+<text x="40" y="500" font-family="monospace" font-size="15" fill="#93a5d8">total 4.14 km · walk 55 min · dwell 90 min · total 145 min · gold = on theme</text>
+</svg>
